@@ -21,3 +21,6 @@ release/
 # 主程序相关(本地保留,不入仓库)
 docs/
 interfaces/
+
+# 本地临时归档(截图等)
+_archive_local/
