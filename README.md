@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **本仓库已归档（不再独立迭代）**  
+> 桌宠功能已于 **ReminNote v2.1.0** 正式原生合并进主项目：[**wakawaka12/ReminNote**](https://github.com/wakawaka12/ReminNote)（内置 7 款统一画风 2D AI 娘、原生毛玻璃右键菜单、纯正向轻养成、Kazumi 安静陪看与全屏自动隐藏，支持与极简悬浮球一键切换）。  
+> 下方内容仅作为旧版独立 .NET 10 WPF 桌宠的历史记录保留。
+
 # 🐋 大肥鱼桌宠(Whale Pet)
 
 > DeepSeek「鲸鱼娘 · 大肥鱼」风格的**桌面宠物游戏** —— 平时安静陪伴,贴上屏幕边缘就绕屏奔跑。
